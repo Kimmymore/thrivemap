@@ -6,7 +6,7 @@
     "healthcare_count": 0,
     "note": "Populated automatically each July by .github/workflows/update-external-scores.yml",
     "equaldex_count": 77,
-    "equaldex_updated": "2026-11-30T10:58:10Z"
+    "equaldex_updated": "2026-12-07T10:56:01Z"
   },
   "gpi": {},
   "rainbow": {},
@@ -28,9 +28,9 @@
       "lgbtq_social": 34.85
     },
     "AR": {
-      "ei": 75.01,
+      "ei": 74.66,
       "lgbtq_orient": 89.18,
-      "lgbtq_social": 60.83
+      "lgbtq_social": 60.13
     },
     "AT": {
       "ei": 73.61,
@@ -38,9 +38,9 @@
       "lgbtq_social": 59.73
     },
     "AU": {
-      "ei": 78.13,
+      "ei": 77.68,
       "lgbtq_orient": 95.05,
-      "lgbtq_social": 61.22
+      "lgbtq_social": 60.31
     },
     "BB": {
       "ei": 55.46,
@@ -48,9 +48,9 @@
       "lgbtq_social": 70.92
     },
     "BE": {
-      "ei": 77.65,
+      "ei": 77.05,
       "lgbtq_orient": 94.6,
-      "lgbtq_social": 60.7
+      "lgbtq_social": 59.49
     },
     "BG": {
       "ei": 44.35,
@@ -63,9 +63,9 @@
       "lgbtq_social": 38.42
     },
     "BR": {
-      "ei": 74.05,
-      "lgbtq_orient": 92.02,
-      "lgbtq_social": 56.09
+      "ei": 75.99,
+      "lgbtq_orient": 95.85,
+      "lgbtq_social": 56.14
     },
     "BW": {
       "ei": 53.28,
@@ -78,9 +78,9 @@
       "lgbtq_social": 43.57
     },
     "CA": {
-      "ei": 78.17,
+      "ei": 77.61,
       "lgbtq_orient": 94.37,
-      "lgbtq_social": 61.98
+      "lgbtq_social": 60.85
     },
     "CH": {
       "ei": 70.36,
@@ -88,9 +88,9 @@
       "lgbtq_social": 64.4
     },
     "CL": {
-      "ei": 80.24,
+      "ei": 79.2,
       "lgbtq_orient": 100,
-      "lgbtq_social": 60.48
+      "lgbtq_social": 58.39
     },
     "CN": {
       "ei": 56.25,
@@ -98,9 +98,9 @@
       "lgbtq_social": 65.83
     },
     "CO": {
-      "ei": 71.07,
+      "ei": 70.45,
       "lgbtq_orient": 92,
-      "lgbtq_social": 50.13
+      "lgbtq_social": 48.9
     },
     "CR": {
       "ei": 69.13,
@@ -128,9 +128,9 @@
       "lgbtq_social": 64.06
     },
     "DE": {
-      "ei": 79.72,
+      "ei": 79.47,
       "lgbtq_orient": 99.2,
-      "lgbtq_social": 60.25
+      "lgbtq_social": 59.75
     },
     "DK": {
       "ei": 81.7,
@@ -148,9 +148,9 @@
       "lgbtq_social": 43.84
     },
     "ES": {
-      "ei": 83.49,
+      "ei": 82.93,
       "lgbtq_orient": 99.94,
-      "lgbtq_social": 67.04
+      "lgbtq_social": 65.92
     },
     "FI": {
       "ei": 76.36,
@@ -163,14 +163,14 @@
       "lgbtq_social": null
     },
     "FR": {
-      "ei": 74.16,
+      "ei": 73.91,
       "lgbtq_orient": 90,
-      "lgbtq_social": 58.33
+      "lgbtq_social": 57.83
     },
     "GB": {
-      "ei": 64.17,
+      "ei": 63.84,
       "lgbtq_orient": 73.8,
-      "lgbtq_social": 54.54
+      "lgbtq_social": 53.89
     },
     "GR": {
       "ei": 65.7,
@@ -183,14 +183,14 @@
       "lgbtq_social": 33.5
     },
     "HU": {
-      "ei": 52.17,
+      "ei": 52.56,
       "lgbtq_orient": 64.4,
-      "lgbtq_social": 39.95
+      "lgbtq_social": 40.72
     },
     "IE": {
-      "ei": 70.1,
+      "ei": 70.47,
       "lgbtq_orient": 80.8,
-      "lgbtq_social": 59.4
+      "lgbtq_social": 60.13
     },
     "IL": {
       "ei": 62.34,
@@ -208,14 +208,14 @@
       "lgbtq_social": 90.49
     },
     "IT": {
-      "ei": 66.32,
+      "ei": 66.52,
       "lgbtq_orient": 73.7,
-      "lgbtq_social": 58.94
+      "lgbtq_social": 59.34
     },
     "JP": {
-      "ei": 53.4,
+      "ei": 52.01,
       "lgbtq_orient": 56.82,
-      "lgbtq_social": 49.98
+      "lgbtq_social": 47.21
     },
     "KH": {
       "ei": 47.88,
@@ -223,9 +223,9 @@
       "lgbtq_social": 50.75
     },
     "KR": {
-      "ei": 43.26,
+      "ei": 42.96,
       "lgbtq_orient": 47.83,
-      "lgbtq_social": 38.69
+      "lgbtq_social": 38.09
     },
     "LA": {
       "ei": 46.35,
@@ -263,9 +263,9 @@
       "lgbtq_social": 60.61
     },
     "MX": {
-      "ei": 71.16,
+      "ei": 70.34,
       "lgbtq_orient": 85.67,
-      "lgbtq_social": 56.64
+      "lgbtq_social": 55.01
     },
     "MZ": {
       "ei": 48.35,
@@ -278,9 +278,9 @@
       "lgbtq_social": 33.43
     },
     "NL": {
-      "ei": 76.96,
+      "ei": 76.23,
       "lgbtq_orient": 89.6,
-      "lgbtq_social": 64.32
+      "lgbtq_social": 62.86
     },
     "NO": {
       "ei": 88.53,
@@ -298,9 +298,9 @@
       "lgbtq_social": 65.39
     },
     "PE": {
-      "ei": 53.29,
+      "ei": 52.86,
       "lgbtq_orient": 62.22,
-      "lgbtq_social": 44.35
+      "lgbtq_social": 43.5
     },
     "PH": {
       "ei": 54.04,
@@ -308,9 +308,9 @@
       "lgbtq_social": 58.67
     },
     "PL": {
-      "ei": 51.16,
+      "ei": 50.32,
       "lgbtq_orient": 59.2,
-      "lgbtq_social": 43.13
+      "lgbtq_social": 41.44
     },
     "PT": {
       "ei": 77.06,
@@ -333,14 +333,14 @@
       "lgbtq_social": 66.4
     },
     "SE": {
-      "ei": 76.92,
+      "ei": 76.37,
       "lgbtq_orient": 88.57,
-      "lgbtq_social": 65.26
+      "lgbtq_social": 64.18
     },
     "SG": {
-      "ei": 44.17,
+      "ei": 44.61,
       "lgbtq_orient": 39.6,
-      "lgbtq_social": 48.73
+      "lgbtq_social": 49.61
     },
     "SI": {
       "ei": 64.45,
@@ -363,9 +363,9 @@
       "lgbtq_social": 22.97
     },
     "TH": {
-      "ei": 65.22,
+      "ei": 66.36,
       "lgbtq_orient": 63.2,
-      "lgbtq_social": 67.24
+      "lgbtq_social": 69.53
     },
     "TW": {
       "ei": 59.67,
@@ -378,9 +378,9 @@
       "lgbtq_social": 38.67
     },
     "US": {
-      "ei": 65.85,
+      "ei": 65.29,
       "lgbtq_orient": 76.1,
-      "lgbtq_social": 55.59
+      "lgbtq_social": 54.48
     },
     "UY": {
       "ei": 87.13,
@@ -393,9 +393,9 @@
       "lgbtq_social": 52.71
     },
     "ZA": {
-      "ei": 67.12,
+      "ei": 67.38,
       "lgbtq_orient": 76.8,
-      "lgbtq_social": 57.45
+      "lgbtq_social": 57.95
     }
   }
 }
