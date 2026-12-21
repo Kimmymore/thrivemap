@@ -6,7 +6,7 @@
     "healthcare_count": 0,
     "note": "Populated automatically each July by .github/workflows/update-external-scores.yml",
     "equaldex_count": 77,
-    "equaldex_updated": "2026-12-14T16:47:30Z"
+    "equaldex_updated": "2026-12-21T08:20:23Z"
   },
   "gpi": {},
   "rainbow": {},
@@ -38,8 +38,8 @@
       "lgbtq_social": 59.73
     },
     "AU": {
-      "ei": 77.68,
-      "lgbtq_orient": 95.05,
+      "ei": 77.81,
+      "lgbtq_orient": 95.3,
       "lgbtq_social": 60.31
     },
     "BB": {
@@ -103,8 +103,8 @@
       "lgbtq_social": 48.9
     },
     "CR": {
-      "ei": 69.13,
-      "lgbtq_orient": 84.58,
+      "ei": 70.18,
+      "lgbtq_orient": 86.67,
       "lgbtq_social": 53.68
     },
     "CU": {
