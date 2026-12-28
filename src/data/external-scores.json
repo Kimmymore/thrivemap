@@ -6,7 +6,7 @@
     "healthcare_count": 0,
     "note": "Populated automatically each July by .github/workflows/update-external-scores.yml",
     "equaldex_count": 77,
-    "equaldex_updated": "2026-12-21T08:20:23Z"
+    "equaldex_updated": "2026-12-28T09:17:20Z"
   },
   "gpi": {},
   "rainbow": {},
@@ -38,8 +38,8 @@
       "lgbtq_social": 59.73
     },
     "AU": {
-      "ei": 77.81,
-      "lgbtq_orient": 95.3,
+      "ei": 77.56,
+      "lgbtq_orient": 94.8,
       "lgbtq_social": 60.31
     },
     "BB": {
@@ -118,8 +118,8 @@
       "lgbtq_social": 80.48
     },
     "CY": {
-      "ei": 51.35,
-      "lgbtq_orient": 66.27,
+      "ei": 51.48,
+      "lgbtq_orient": 66.53,
       "lgbtq_social": 36.44
     },
     "CZ": {
@@ -278,8 +278,8 @@
       "lgbtq_social": 33.43
     },
     "NL": {
-      "ei": 76.23,
-      "lgbtq_orient": 89.6,
+      "ei": 75.23,
+      "lgbtq_orient": 87.6,
       "lgbtq_social": 62.86
     },
     "NO": {
@@ -303,8 +303,8 @@
       "lgbtq_social": 43.5
     },
     "PH": {
-      "ei": 54.04,
-      "lgbtq_orient": 49.41,
+      "ei": 54.1,
+      "lgbtq_orient": 49.52,
       "lgbtq_social": 58.67
     },
     "PL": {
@@ -378,8 +378,8 @@
       "lgbtq_social": 38.67
     },
     "US": {
-      "ei": 65.29,
-      "lgbtq_orient": 76.1,
+      "ei": 65.3,
+      "lgbtq_orient": 76.13,
       "lgbtq_social": 54.48
     },
     "UY": {
